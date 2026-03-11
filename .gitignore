@@ -1,0 +1,15 @@
+# Machine Learning specific
+mlruns/
+models/*.pkl
+data/*.csv
+
+# Python environment and cache
+__pycache__/
+*.pyc
+.env
+.venv/
+env/
+
+# IDE specific
+.vscode/
+.idea/
